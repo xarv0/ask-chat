@@ -1,0 +1,17 @@
+{
+  "name": "ask-chat",
+  "displayName": "Ask Chat",
+  "version": "0.1.0",
+  "author": {
+    "name": "xarv0",
+    "url": "https://github.com/xarv0"
+  },
+  "homepage": "https://github.com/xarv0/ask-chat",
+  "repository": "https://github.com/xarv0/ask-chat",
+  "description": "Search and read your other Antigravity conversations, then hand off tasks using their context and files via /ask-chat.",
+  "suggestedPrompts": [
+    "/ask-chat find my other chat about the website animation and export an MP4 with these specs",
+    "/ask-chat summarize what we decided in my previous conversation",
+    "/ask-chat list my recent conversations and their project folders"
+  ]
+}
